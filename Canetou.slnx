@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Canetou.Mobile/Canetou.Mobile.csproj" Id="73dd372e-a418-4e0a-b98f-40f2e1b7c7df">
+      <Deploy Solution="Debug|*" />
+    </Project>
+  </Folder>
+  <Folder Name="/tests/" />
+</Solution>

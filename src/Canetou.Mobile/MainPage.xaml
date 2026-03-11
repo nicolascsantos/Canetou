@@ -1,0 +1,82 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Canetou.Mobile.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+            <Image
+                Source="dotnet_bot.png"
+                HeightRequest="185"
+                Aspect="AspectFit"
+                SemanticProperties.Description="dot net bot in a submarine number ten" />
+
+            <Label
+                x:Name="lblDoseQuantity"
+                Text="Quantidade por dose (em mg):"/>
+
+            <Entry 
+                x:Name="txtDoseQuantity"
+                Placeholder="Quantidade por dose (mg)."
+                Text="{Binding MeuTexto}"
+                Keyboard="Numeric"
+                MaxLength="100"
+                IsPassword="False"/>
+
+            <Label
+                x:Name="lblClicksQuantity"
+                Text="Quantidade de cliques:"/>
+
+            <Entry 
+                x:Name="txtClicksQuantity"
+                Placeholder="Número de cliques"
+                Text="{Binding MeuTextoCliques}"
+                Keyboard="Numeric"
+                MaxLength="100"
+                IsPassword="False"/>
+
+            <Label
+                x:Name="lblExpectedDose"
+                Text="Quantidade de cliques para valor desejado:"/>
+
+            <Entry 
+                x:Name="txtExpectedDose"
+                Placeholder=""
+                Text="{Binding MeuTextoDoseEsperada}"
+                Keyboard="Numeric"
+                MaxLength="100"
+                IsPassword="False"/>
+
+            <Label
+                x:Name="lblResult"
+                Text="Quantidade de cliques para valor desejado:"/> 
+
+            <Entry 
+                x:Name="txtResult"
+                Placeholder="Resultado do cálculo"
+                Text="{Binding MeuTextoResultado}"
+                Keyboard="Numeric"
+                MaxLength="100"
+                IsPassword="False" 
+                IsEnabled="False"/>
+
+
+            <Button
+                x:Name="CalculateBtn"
+                Text="Calcular" 
+                SemanticProperties.Hint="Calcula a quantidade de cliques para a quantidade de mg desejada."
+                Clicked="OnCalculateClicked"
+                HorizontalOptions="Fill" />
+
+            <Button 
+                x:Name="LimparBtn"
+                Text="Limpar"
+                SemanticProperties.Hint="Limpa os campos do formulário."
+                Clicked="OnClearFieldsClicked"
+                HorizontalOptions="Fill"/>
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
